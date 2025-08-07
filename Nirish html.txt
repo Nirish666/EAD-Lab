@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chessboard with Pieces</title>
+  <style>
+    .chessboard {
+      display: grid;
+      grid-template-columns: repeat(8, 60px);
+      grid-template-rows: repeat(8, 60px);
+      width: 480px;
+      height: 480px;
+      border: 2px solid #333;
+      font-size: 40px;
+      font-family: "Arial Unicode MS", Arial, sans-serif;
+      text-align: center;
+      line-height: 60px;
+      user-select: none;
+    }
+
+    .square {
+      width: 60px;
+      height: 60px;
+    }
+
+    .white {
+      background-color: #f0d9b5;
+    }
+
+    .black {
+      background-color: #b58863;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="chessboard">
+    <!-- Row 1: Black pieces -->
+    <div class="square black">&#9820;</div> <!-- Black Rook -->
+    <div class="square white">&#9822;</div> <!-- Black Knight -->
+    <div class="square black">&#9821;</div> <!-- Black Bishop -->
+    <div class="square white">&#9819;</div> <!-- Black Queen -->
+    <div class="square black">&#9818;</div> <!-- Black King -->
+    <div class="square white">&#9821;</div> <!-- Black Bishop -->
+    <div class="square black">&#9822;</div> <!-- Black Knight -->
+    <div class="square white">&#9820;</div> <!-- Black Rook -->
+
+    <!-- Row 2: Black pawns -->
+    <div class="square white">&#9823;</div>
+    <div class="square black">&#9823;</div>
+    <div class="square white">&#9823;</div>
+    <div class="square black">&#9823;</div>
+    <div class="square white">&#9823;</div>
+    <div class="square black">&#9823;</div>
+    <div class="square white">&#9823;</div>
+    <div class="square black">&#9823;</div>
+
+    <!-- Rows 3-6: Empty squares -->
+    <div class="square black"></div>
+
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+    <div class="square white"></div>
+    <div class="square black"></div>
+
+    <!-- Row 7: White pawns -->
+    <div class="square black">&#9817;</div>
+    <div class="square white">&#9817;</div>
+    <div class="square black">&#9817;</div>
+    <div class="square white">&#9817;</div>
+    <div class="square black">&#9817;</div>
+    <div class="square white">&#9817;</div>
+    <div class="square black">&#9817;</div>
+    <div class="square white">&#9817;</div>
+
+    <!-- Row 8: White pieces -->
+    <div class="square white">&#9814;</div> <!-- White Rook -->
+    <div class="square black">&#9816;</div> <!-- White Knight -->
+    <div class="square white">&#9815;</div> <!-- White Bishop -->
+    <div class="square black">&#9813;</div> <!-- White Queen -->
+    <div class="square white">&#9812;</div> <!-- White King -->
+    <div class="square black">&#9815;</div> <!-- White Bishop -->
+    <div class="square white">&#9816;</div> <!-- White Knight -->
+    <div class="square black">&#9814;</div> <!-- White Rook -->
+  </div>
+
+</body>
+</html>
